@@ -1,0 +1,21 @@
+# Node / npm (if ever used)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Build/Dist (if added later)
+dist/
+build/
+
+# Netlify/Vercel
+.vercel
+.netlify

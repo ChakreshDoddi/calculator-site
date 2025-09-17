@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CalcX — Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg'/>">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>Calc<span>X</span></h1>
+      <button id="themeToggle" class="ghost" aria-label="Toggle theme">🌓</button>
+    </header>
+
+    <section class="calculator" role="application" aria-label="Calculator">
+      <div class="display" aria-live="polite" aria-atomic="true">
+        <div id="prev" class="prev"></div>
+        <div id="curr" class="curr">0</div>
+      </div>
+
+      <div class="keys" role="group" aria-label="Calculator keys">
+        <button data-action="clear" class="pill">AC</button>
+        <button data-action="sign">±</button>
+        <button data-action="percent">%</button>
+        <button data-op="÷" class="op">÷</button>
+
+        <button data-num="7">7</button>
+        <button data-num="8">8</button>
+        <button data-num="9">9</button>
+        <button data-op="×" class="op">×</button>
+
+        <button data-num="4">4</button>
+        <button data-num="5">5</button>
+        <button data-num="6">6</button>
+        <button data-op="−" class="op">−</button>
+
+        <button data-num="1">1</button>
+        <button data-num="2">2</button>
+        <button data-num="3">3</button>
+        <button data-op="+" class="op">+</button>
+
+        <button data-action="del">⌫</button>
+        <button data-num="0" class="zero">0</button>
+        <button data-action="dot">.</button>
+        <button data-action="equals" class="equals">=</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with ❤ for practice. Keyboard support: 0–9, + − * /, ., Enter, Backspace, Esc.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
